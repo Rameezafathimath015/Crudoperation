@@ -35,7 +35,7 @@ const CrudOperation: React.FC<ICrudOperationProps> = ({ webPartTitle, listName, 
   };
 
 
-
+// the below code fetches the sharepoint list column values
   const fetchData = async (): Promise<void> => {
     try {
 
