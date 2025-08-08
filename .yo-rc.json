@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.18.0",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "spfx-crud-operation",
+    "libraryId": "e2ec0149-f278-4206-a8ef-e919f81b916e",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "spfx-crud-operation",
+    "solutionShortDescription": "spfx-crud-operation description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}
